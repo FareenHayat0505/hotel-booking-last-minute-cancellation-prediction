@@ -30,4 +30,4 @@ Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
 
 ## Files
 - `hotel_booking_cancellation_prediction.ipynb`: full analysis with outputs saved
-- # hotel-booking-last-minute-cancellation-prediction
+
